@@ -1,9 +1,6 @@
 # Entwicklungsprozess
 Entwicklung eines Tauchspiels basierend auf libGDX für das Softwarepraktikum  an der Freien Universität Berlin
 
-* [Übersicht](#uebersicht)
-	* [Am Anfang war das Bild](#firstWeek)
-	* [Explosion](#secondWeek)
 
 ## Am Anfang war das Bild
 
