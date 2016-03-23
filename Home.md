@@ -4,7 +4,7 @@ Entwicklung eines Tauchspiels basierend auf libGDX für das Softwarepraktikum  a
 
 ## Am Anfang war das Bild
 
-Der Einstieg in die Spieleentwicklung begann mit Konzept-Kunst: Nach unseren Lieblingssportarten befragt, sollten sich die TeilnehmerInnen des Seminars überlegen, wie sich die Essenz des Sport in eine Sportsimulation wiedergeben könnte. JedeR TeilnehmerIn eine grobe Skizze eines Spielbildschirmes. Diese eher detailarmen Entwürfe wurde im Laufe der ersten Woche mittels im Internet gesammelter Bilder ausgebaut.
+Der Einstieg in die Spieleentwicklung begann mit Konzept-Kunst: Nach unseren Lieblingssportarten befragt, sollten sich die TeilnehmerInnen des Seminars überlegen, wie sich die Essenz des Sport in eine Sportsimulation wiedergeben könnte. JedeR TeilnehmerIn erstellte eine grobe Skizze eines Spielbildschirmes. Diese eher detailarmen Entwürfe wurde im Laufe der ersten Woche mittels im Internet gesammelter Bilder ausgebaut.
 
 ![alt tag](https://github.com/NummerEins/dive/blob/master/BearbeiterterTaucher.png)
 
